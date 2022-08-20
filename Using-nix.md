@@ -7,5 +7,6 @@ Move to the package direction and run `nix build`. The built packages will be pu
 # Useful package manager
 https://github.com/nmattia/niv
 # Binary cache docs
+https://nixos.org/manual/nix/stable/package-management/binary-cache-substituter.html
 https://nixos.wiki/wiki/Binary_Cache
 
