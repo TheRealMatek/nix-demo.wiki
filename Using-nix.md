@@ -2,6 +2,7 @@
 nix-channel --add https://github.com/TheRealMatek/nix-demo/archive/refs/heads/main.tar.gz demo
 # Installing packages from channel
 nix-env -i package_name
+
 for example nix-env -i echolib
 # Updating channel
 nix-channel --update
