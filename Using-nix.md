@@ -14,7 +14,7 @@ After adding a channel, it should be updated
 for example `nix-env -i echolib`
 
 # Querying packages
-nix-env -q package_name
+`nix-env -q package_name`
 
 # Local package build
 
