@@ -1,16 +1,20 @@
 # Adding this channel
 After installing, you have to add this repository as a channel, so that it's packages are available for install
 
-nix-channel --add https://github.com/TheRealMatek/nix-demo/archive/refs/heads/main.tar.gz demo
+`nix-channel --add https://github.com/TheRealMatek/nix-demo/archive/refs/heads/main.tar.gz demo`
 
 # Updating channel
 After adding a channel, it should be updated
-nix-channel --update
+
+`nix-channel --update`
 
 # Installing packages from channel
-nix-env -i package_name
+`nix-env -i package_name`
 
-for example nix-env -i echolib
+for example `nix-env -i echolib`
+
+# Querying packages
+nix-env -q package_name
 
 # Local package build
 
