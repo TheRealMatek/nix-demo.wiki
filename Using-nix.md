@@ -3,6 +3,9 @@ After installing, you have to add this repository as a channel, so that it's pac
 
 `nix-channel --add https://github.com/TheRealMatek/nix-demo/archive/refs/heads/main.tar.gz demo`
 
+Do note, the actual dependencies of packages are not part of this definition. Those are read from the sources.json file.
+But in order to actually install packages available here, this still needs to be added.
+
 # Updating channel
 After adding a channel, it should be updated
 
