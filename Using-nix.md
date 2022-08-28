@@ -1,3 +1,7 @@
+# Official nix documentation
+For anything possibly not described in this wiki. Please refer to the official nix documentation located at https://nixos.org/manual/nix/stable/introduction.html
+
+
 # Adding this channel
 After installing, you have to add this repository as a channel, so that it's packages are available for install
 
@@ -43,6 +47,9 @@ Rolling back to a specific generation: `nix-env --switch-generation 43`
 # Clean unused packages
 Removes all the currently unused packages.
 `nix-collect-garbage`
+
+# Nix store
+Packages are stored in the nix store. Which is located at /nix/store.
 
 # Useful package manager
 
