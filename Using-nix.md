@@ -18,7 +18,19 @@ for example `nix-env -i echolib`
 
 # Local package build
 
-Move to the package direction and run `nix build`. The built packages will be put in a folder called result.
+Move to the package directory and run `nix build`. The built packages will be put in a folder called result.
+
+# Upgrading packages
+First the channel needs to be updated and then packages can be upgraded. Like `apt get update` and `apt get upgrade` in Ubuntu.
+
+`nix-env --upgrade package_name`
+
+for example `nix-env --upgrade echolib`
+
+# Clean unused packages
+
+`nix-collect-garbage`
+
 # Useful package manager
 
 https://github.com/nmattia/niv
