@@ -27,8 +27,18 @@ First the channel needs to be updated and then packages can be upgraded. Like `a
 
 for example `nix-env --upgrade echolib`
 
-# Clean unused packages
+# Generations
+A new generation is created each time a new version of a package is installed.
 
+To list all the generations:
+`nix-env --list-generations`
+
+Rollback to a previous generation of packages: `nix-env --rollback`
+
+Rolling back to a specific generation: `nix-env --switch-generation 43`
+
+# Clean unused packages
+Removes all the currently unused packages.
 `nix-collect-garbage`
 
 # Useful package manager
